@@ -126,6 +126,8 @@
   },
   "resolutions": {
     "**/node-gyp": "8.4.1",
-    "**/@babel/runtime": "7.5.5"
+    "**/@babel/runtime": "7.5.5",
+    "**/websocket-driver": "0.8.3",
+    "**/flat": "4.1.1"
   }
 }
